@@ -1,0 +1,17 @@
+= Shlaer-Mellor Commons
+
+image::https://xtuml.github.io/smc/smc1.png[Shlaer-Mellor Commons title page]
+image::https://xtuml.github.io/smc/smc2.png[Shlaer-Mellor Commons mission]
+image::https://xtuml.github.io/smc/smc3.png[Shlaer-Mellor Commons description]
+image::https://xtuml.github.io/smc/smc4.png[Shlaer-Mellor Commons organization]
+
+== For More Information
+
+* https://abstractsolutions.co.uk/[Abstract Solutions]
+* https://mailetechnical.com/[maile TECHNICAL]
+* http://modelcompilers.com/[Model Compilers LLC]
+* https://modelint.com/[Model Integration LLC]
+* https://onefact.net/[One Fact Inc]
+* https://xtuml.org/[xtUML.org]
+
+
